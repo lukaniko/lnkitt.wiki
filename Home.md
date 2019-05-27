@@ -10,5 +10,7 @@ ROADMAP
 
 * Add more effects 
 * Add more features to the app 
-* Made a circuit able to drive big led or lamps, using the 12 volts on car /             _**DONE 25/05/2019**_
-* Drawed the circuit on EasyEDA and also i'm preparing the PCB for a possible printing.  _**DONE 27/05/2019**_
+* Made a circuit able to drive big led or lamps, using the 12 volts on car.   _**DONE 25/05/2019**_
+* Drawed the circuit on EasyEDA.                                              _**DONE 27/05/2019**_
+* preparing the PCB for a possible printing
+* Print the PCB.
